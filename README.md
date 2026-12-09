@@ -17,15 +17,15 @@ Silent sending delivers a notification without sound. Other Telegram clients man
 
 ## Source and build
 
-TelegramR 0.5.4 is based on Telegram Desktop v7.5.0, commit `d9e3a015e30b62e3af643e71d5198bc1c883a09a`. Clone the upstream repository, check out that commit, initialize its submodules, and apply the cumulative patch with `git apply TelegramR-source.patch`. The matching release source archive includes the patch, the Windows installer recipe, the updater helper source, and build instructions.
+TelegramR 0.5.5 is based on Telegram Desktop v7.5.1, commit `ba156448df18114601c1ede75cfc7a654a553ed1`. Clone the upstream repository, check out that commit, initialize its submodules, and apply the cumulative patch with `git apply TelegramR-source.patch`. The matching release source archive includes the patch, the Windows installer recipe, the updater helper source, and build instructions.
 
 Use MSVC 14.44, static Qt 6.12.0, OpenSSL 3.5.9, and Ninja Multi-Config. Configure a Windows x64 Release build with your own Telegram API credentials and `DESKTOP_APP_DISABLE_AUTOUPDATE=ON`.
 
-[Upstream source](https://github.com/telegramdesktop/tdesktop/tree/v7.5.0) · [TelegramR releases](https://github.com/Qahnaarin7/TelegramR/releases)
+[Upstream source](https://github.com/telegramdesktop/tdesktop/tree/v7.5.1) · [TelegramR releases](https://github.com/Qahnaarin7/TelegramR/releases)
 
 ## Updates and license
 
-When upgrading from 0.5.3 or earlier, run the 0.5.4 installer over your existing installation to keep your profile. This one-time installation switches TelegramR to its new release verification key so it can install future signed updates from the app.
+When upgrading from 0.5.3 or earlier, run the current installer over your existing installation to keep your profile. This one-time installation switches TelegramR to its new release verification key so it can install future signed updates from the app.
 
 TelegramR verifies an Ed25519-signed release manifest and checks the installer’s SHA-256 and size before installation. The official version check shows the upstream release and compares it with the version used by TelegramR. Upstream changes are integrated into a new TelegramR build.
 
