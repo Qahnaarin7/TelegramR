@@ -17,11 +17,11 @@ Silent sending delivers a notification without sound. Other Telegram clients man
 
 ## Source and build
 
-TelegramR 0.5.5 is based on Telegram Desktop v7.5.1, commit `ba156448df18114601c1ede75cfc7a654a553ed1`. Clone the upstream repository, check out that commit, initialize its submodules, and apply the cumulative patch with `git apply TelegramR-source.patch`. The matching release source archive includes the patch, the Windows installer recipe, the updater helper source, and build instructions.
+TelegramR 0.5.6 is based on Telegram Desktop v7.6.0, commit `9c7a5c6e2981217889822d18931b10a25316fadd`. Clone the upstream repository, check out that commit, initialize its submodules, and apply the cumulative patch with `git apply TelegramR-source.patch`. The matching release source archive includes the patch, the Windows installer recipe, the updater helper source, and build instructions.
 
 Use MSVC 14.44, static Qt 6.12.0, OpenSSL 3.5.9, and Ninja Multi-Config. Configure a Windows x64 Release build with your own Telegram API credentials and `DESKTOP_APP_DISABLE_AUTOUPDATE=ON`.
 
-[Upstream source](https://github.com/telegramdesktop/tdesktop/tree/v7.5.1) · [TelegramR releases](https://github.com/Qahnaarin7/TelegramR/releases)
+[Upstream source](https://github.com/telegramdesktop/tdesktop/tree/v7.6.0) · [TelegramR releases](https://github.com/Qahnaarin7/TelegramR/releases)
 
 ## Updates and license
 
